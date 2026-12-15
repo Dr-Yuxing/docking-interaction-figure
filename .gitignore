@@ -1,0 +1,21 @@
+# Environment & binaries (recreated by setup.py)
+.venv/
+scripts/bin/
+
+# Docking outputs
+results/
+docking_results/
+output/
+*.pdbqt
+*.pse
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
