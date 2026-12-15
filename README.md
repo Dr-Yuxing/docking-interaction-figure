@@ -17,13 +17,13 @@ Built for people who want to ask "can this molecule fit this pocket, and what do
 ## Install as a skill
 
 ```bash
-npx skills add <your-github-username>/docking-interaction-figure
+npx skills add Dr-Yuxing/docking-interaction-figure
 ```
 
 Or clone into your skills directory:
 
 ```bash
-git clone https://github.com/<your-github-username>/docking-interaction-figure.git \
+git clone https://github.com/Dr-Yuxing/docking-interaction-figure.git \
   ~/.workbuddy/skills/docking-interaction-figure
 ```
 
@@ -81,7 +81,7 @@ results/
 - Internet access on first run (RCSB download + pip + Vina binary).
 - No GPU, no API keys, no commercial software.
 
-`setup.py` pins `meeko==0.6.1` and uses its `--read_pdb` receptor path, avoiding a ProDy source build; Vina is installed as a prebuilt binary to avoid a Boost compile. This is what makes the skill work on a clean Windows machine.
+`setup.py` installs `meeko>=0.7,<0.8` with `gemmi` and `scipy`, and uses Meeko's `--read_pdb` receptor path to avoid a ProDy source build; Vina is installed as a prebuilt binary to avoid a Boost compile. This is what makes the skill work on a clean Windows machine with Python 3.12.
 
 ## Important caveats
 
